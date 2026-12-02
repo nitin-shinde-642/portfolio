@@ -9,6 +9,7 @@ const nextConfig: NextConfig = {
   // Experimental features for performance
   experimental: {
     optimizePackageImports: ["lucide-react", "motion"],
+    agentUpgrade: "security",
   },
 
   // TypeScript strict checking
