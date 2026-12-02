@@ -148,10 +148,36 @@ function ProjectCard({ project, style, className }: ProjectCardProps) {
         </span>
       )}
 
-      {/* Title */}
-      <h3 className="text-lg font-bold text-[#FAFAFA] leading-tight mb-3 font-['Space_Grotesk',sans-serif]">
-        {project.title}
-      </h3>
+      {/* Title & live link */}
+      <div className="flex items-start justify-between gap-3 mb-3">
+        <h3 className="text-lg font-bold text-[#FAFAFA] leading-tight font-['Space_Grotesk',sans-serif]">
+          {project.title}
+        </h3>
+        {project.linkUrl && (
+          <a
+            href={project.linkUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="shrink-0 inline-flex items-center gap-1 font-mono text-xs text-[#22D3EE] hover:text-[#8B5CF6] transition-colors border border-white/10 bg-white/[0.03] px-2.5 py-1 rounded-full"
+            aria-label={`Visit ${project.linkLabel}`}
+          >
+            <span>{project.linkLabel}</span>
+            <svg
+              width="12"
+              height="12"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M7 17L17 7M7 7h10v10" />
+            </svg>
+          </a>
+        )}
+      </div>
 
       {/* Architecture pipeline */}
       <div className="mb-4">

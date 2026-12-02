@@ -145,7 +145,7 @@ export function About() {
               </div>
               <div>
                 <p className="text-xs text-[#71717A] font-mono">Specialization</p>
-                <p className="text-sm font-semibold text-[#FAFAFA]">Full-Stack & Backend PHP / Laravel / WP</p>
+                <p className="text-sm font-semibold text-[#FAFAFA]">WordPress, Laravel &amp; Next.js</p>
               </div>
             </div>
           </SpotlightCard>
@@ -217,7 +217,7 @@ export function About() {
               Emerging Leader Award
             </h4>
             <p className="mt-1 text-xs text-[#A1A1AA] leading-relaxed">
-              SiGa Systems Pvt. Ltd. — awarded for proactive project ownership and technical excellence.
+              SiGa Systems Pvt. Ltd. — earned for technical ownership and delivery excellence.
             </p>
           </SpotlightCard>
 
@@ -266,11 +266,11 @@ export function About() {
             </div>
             <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
               {[
-                { label: "E-Commerce Stores", icon: "🛒", tech: "WooCommerce / Dokan" },
-                { label: "Subscription Apps", icon: "🔄", tech: "Recurring billing & retries" },
-                { label: "Job Boards", icon: "📋", tech: "Paid listings & tiers" },
-                { label: "Marketing Integrations", icon: "⚡", tech: "Eloqua / CRMs" },
-                { label: "HRMS Systems", icon: "🏢", tech: "Attendance, leave, APIs" },
+                { label: "Licensing & Checkout", icon: "🔑", tech: "CleverBridge / Webhooks" },
+                { label: "E-Commerce Stores", icon: "🛒", tech: "WooCommerce / Stripe / SFDC" },
+                { label: "Corporate & Blog", icon: "⚡", tech: "Next.js / Sanity CMS / SEO" },
+                { label: "Multilingual Lead-Gen", icon: "🌐", tech: "WordPress / Polylang / GA4" },
+                { label: "MarTech & CRM Plugins", icon: "📊", tech: "Oracle Eloqua / Custom WP" },
               ].map((item, idx) => (
                 <div
                   key={idx}

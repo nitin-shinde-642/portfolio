@@ -23,9 +23,9 @@ const GRADIENT_TEXT   = "bg-gradient-to-r from-[#8B5CF6] to-[#22D3EE] bg-clip-te
 
 /* ─── Typewriter hook ────────────────────────────────────── */
 const TYPEWRITER_ITEMS = [
-  "Laravel & WordPress Specialist",
-  "WooCommerce Expert",
-  "REST API Developer",
+  "WordPress, Laravel & Next.js",
+  "WooCommerce & MarTech Architect",
+  "Linux & AWS Cloud Ops",
 ] as const;
 
 function useTypewriter(items: readonly string[], charDelay = 55, pause = 1800, eraseDelay = 30) {
@@ -438,7 +438,7 @@ export function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.8, duration: 0.5 }}
           >
-            <span className="text-[#FAFAFA] font-medium">Senior PHP Developer</span>
+            <span className="text-[#FAFAFA] font-medium">Senior Web Architect &amp; Full-Stack Developer</span>
             {" | "}
             <span className="text-[#8B5CF6]">{typewriterText}</span>
             <span
@@ -455,8 +455,8 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 1, duration: 0.6, ease: EASE }}
           >
-            4.5 years building web applications, backend systems, REST APIs,
-            and custom WordPress solutions.
+            4.5+ years owning corporate websites, high-traffic e-commerce platforms,
+            and custom web applications across WordPress, WooCommerce, Laravel, React.js, and Next.js.
           </motion.p>
 
           {/* CTA buttons */}
@@ -536,21 +536,21 @@ export function Hero() {
           {/* Mobile: clean flex wrap */}
           <div className="flex sm:hidden flex-wrap gap-2 mt-4">
             <span className="font-mono text-xs px-3 py-1.5 rounded-full border border-[rgba(255,255,255,0.12)] text-[#A1A1AA] bg-[rgba(17,17,20,0.9)]">
+              WordPress
+            </span>
+            <span className="font-mono text-xs px-3 py-1.5 rounded-full border border-[rgba(255,255,255,0.12)] text-[#A1A1AA] bg-[rgba(17,17,20,0.9)]">
               Laravel
             </span>
             <span className="font-mono text-xs px-3 py-1.5 rounded-full border border-[rgba(255,255,255,0.12)] text-[#A1A1AA] bg-[rgba(17,17,20,0.9)]">
-              WooCommerce
-            </span>
-            <span className="font-mono text-xs px-3 py-1.5 rounded-full border border-[rgba(255,255,255,0.12)] text-[#A1A1AA] bg-[rgba(17,17,20,0.9)]">
-              Stripe
+              Next.js
             </span>
           </div>
 
           {/* Desktop: floating chips with parallax */}
           <div className="hidden sm:block relative mt-4 h-10 w-full overflow-visible">
-            <FloatingChip label="Laravel"     delay={0}   x="0%"   prefersReduced={prefersReduced} />
-            <FloatingChip label="WooCommerce" delay={0.6} x="35%"  prefersReduced={prefersReduced} />
-            <FloatingChip label="Stripe"      delay={1.2} x="72%"  prefersReduced={prefersReduced} />
+            <FloatingChip label="WordPress" delay={0}   x="0%"   prefersReduced={prefersReduced} />
+            <FloatingChip label="Laravel"   delay={0.6} x="36%"  prefersReduced={prefersReduced} />
+            <FloatingChip label="Next.js"   delay={1.2} x="72%"  prefersReduced={prefersReduced} />
           </div>
         </motion.div>
       </div>

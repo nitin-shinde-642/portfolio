@@ -52,11 +52,12 @@ const chipVariants: Variants = {
 // ─── Category descriptions ─────────────────────────────────────────────────────
 
 const descriptions: Record<string, string> = {
-  backend: "Robust architectures, REST APIs, and database engineering.",
-  frontend: "Responsive user interfaces, TypeScript, and modern UI frameworks.",
-  cms: "Custom WordPress plugins, themes, and WooCommerce subscriptions.",
-  cloud: "Linux production servers, AWS infrastructure, and build tools.",
-  integrations: "Payment gateways, CRMs, calendars, and third-party APIs.",
+  cms: "Custom WordPress plugins & themes, WooCommerce, and headless CMS platforms.",
+  backend: "Robust PHP architectures, RESTful APIs, webhooks, and authentication.",
+  frontend: "Modern React/Next.js interfaces, TypeScript, and responsive styling.",
+  martech: "Conversion tracking, CRM automation, payment gateways, and Technical SEO.",
+  databases: "Relational and NoSQL databases, schema design, and query optimization.",
+  cloud: "Zero-downtime Linux/AWS infrastructure, CI/CD, and security hardening.",
 };
 
 // ─── SkillCard ─────────────────────────────────────────────────────────────────

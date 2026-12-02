@@ -26,37 +26,37 @@ const jetbrainsMono = JetBrains_Mono({
 
 // ─── Metadata ─────────────────────────────────────────────────
 export const metadata: Metadata = {
-  metadataBase: new URL("https://nitinshinde.dev"),
+  metadataBase: new URL("https://nitin-shinde-portfolio.vercel.app"),
   title:
-    "Nitin Shinde — Senior PHP Developer | Laravel & WordPress Specialist",
+    "Nitin Shinde — Senior Web Architect & Full-Stack Developer (WordPress, Laravel & Next.js)",
   description:
-    "Portfolio of Nitin Shinde, Senior PHP Developer specializing in Laravel, WordPress, WooCommerce & REST APIs. 4.5+ years building reliable web applications. Based in Pune, India.",
+    "Portfolio of Nitin Shinde, Senior Web Architect & Full-Stack Developer with 4.5+ years owning corporate websites, high-traffic e-commerce platforms, and custom web applications across WordPress, WooCommerce, Laravel, React.js, and Next.js.",
   authors: [{ name: "Nitin Shinde" }],
   creator: "Nitin Shinde",
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://nitinshinde.dev",
+    url: "https://nitin-shinde-portfolio.vercel.app",
     siteName: "Nitin Shinde — Portfolio",
     title:
-      "Nitin Shinde — Senior PHP Developer | Laravel & WordPress Specialist",
+      "Nitin Shinde — Senior Web Architect & Full-Stack Developer (WordPress, Laravel & Next.js)",
     description:
-      "Portfolio of Nitin Shinde, Senior PHP Developer specializing in Laravel, WordPress, WooCommerce & REST APIs. 4.5+ years building reliable web applications.",
+      "Portfolio of Nitin Shinde, Senior Web Architect & Full-Stack Developer with 4.5+ years owning corporate websites, high-traffic e-commerce platforms, and custom web applications.",
     images: [
       {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: "Nitin Shinde — Senior PHP Developer | Laravel & WordPress Specialist",
+        alt: "Nitin Shinde — Senior Web Architect & Full-Stack Developer",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
     title:
-      "Nitin Shinde — Senior PHP Developer | Laravel & WordPress Specialist",
+      "Nitin Shinde — Senior Web Architect & Full-Stack Developer (WordPress, Laravel & Next.js)",
     description:
-      "Portfolio of Nitin Shinde. 4.5+ years building reliable web applications with PHP, Laravel, and WordPress.",
+      "Portfolio of Nitin Shinde. 4.5+ years delivering 30+ client projects across WordPress, WooCommerce, Laravel, React.js, and Next.js.",
     images: ["/opengraph-image"],
   },
   robots: {
@@ -70,7 +70,7 @@ export const metadata: Metadata = {
     },
   },
   alternates: {
-    canonical: "https://nitinshinde.dev",
+    canonical: "https://nitin-shinde-portfolio.vercel.app",
   },
 };
 
@@ -79,8 +79,8 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "Person",
   name: "Nitin Shinde",
-  jobTitle: "Senior PHP Developer",
-  url: "https://nitinshinde.dev",
+  jobTitle: "Senior Web Architect & Full-Stack Developer",
+  url: "https://nitin-shinde-portfolio.vercel.app",
   email: "shindenitin642@gmail.com",
   telephone: "+917620914878",
   address: {
